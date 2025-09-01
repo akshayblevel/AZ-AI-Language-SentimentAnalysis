@@ -1,0 +1,6 @@
+@AZ_AI_Language_SentimentAnalysis_HostAddress = http://localhost:5277
+
+GET {{AZ_AI_Language_SentimentAnalysis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
